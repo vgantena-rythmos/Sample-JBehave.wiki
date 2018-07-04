@@ -1,4 +1,4 @@
-             Test Case writing is a major activity and considered as one of the most important part of testing. It is used by the Testing team, development team as well as the management, it means that test cases clarify what needs to be done to test a system.
+Test Case writing is a major activity and considered as one of the most important part of testing. It is used by the Testing team, development team as well as the management, it means that test cases clarify what needs to be done to test a system.
 
 ### Test Case Design Format
 1. As far as possible, write test cases in such a way that you test only one thing at a time. Do not overlap or complicate test cases. Attempt to make your test cases ‘atomic’.

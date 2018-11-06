@@ -31,7 +31,7 @@ Full details of the issue, giving as much detail as possible. This can include:
 
 * **Actual Results**: What the application did after performing the above steps.
 > Example: "There is no male gender in front of my user name."
-* Expected Results: What the application should have done, if there was no bug.
+* **Expected Results**: What the application should have done, if there was no bug.
 > Example: "My gender is shown in front of my user name."
 
 * **Environment Setup and Configuration**:
@@ -62,13 +62,21 @@ Content from cell 1 | Content from cell 2
 
 * **Milestone**: Please add respective milestone to the bug if possible. if you're not clear please reach to leads. if not have then ignore this action. do NOT assume and add milestone if you're not clear and not know.
 
-* Assignee's/Subscribers: You should ignore this field: If you know specific users who will be assignee in getting notified of this bug you can add them here.
+* **Assignee's/Subscribers**: You should ignore this field: If you know specific users who will be assignee in getting notified of this bug you can add them here.
 
-* Any additional Information
-		Include any additional information such as URL(Test Rail/others), crash data, regression range etc.
-		
-#Avoid duplication - search first
+* **Any additional Information**: 
+Include any additional information such as URL(Test Rail/others), crash data, regression range etc.
+> Example : 
+	Test Case Suite: [TestRail](https://reactorcx.testrail.io/index.php?/runs/view/25)
+
+### Avoid duplication - search first
 
 You don't want to waste people's time reading issue reports that have already been covered by someone else. And in some areas, you may be penalized for writing such bug reports. So, search first, using the kinds of keywords that you would write into your report if needed.
 
 If the problem has already been written into an issue report, it's sometimes useful to add additional facts if you have them.
+
+### Suggestions
+* Do NOT put Issues in Github which are not clear - it should either be a 1) Bug, 2) Enhancement or 3) Question. If it is a Question it has to be either resolved and closed, or turned into an Enhancement or Bug. 
+* Do NOT put Issues in Girthub without labeling them with the labels Bug, Enhancement, or Question.
+* You can NOT have an Issue that is in progress for more than 10 days. EVER. If it takes that long to do it, then something is wrong - either break it up into smaller issues, or clarify what you are trying to do.
+* If an Issue is blocked due to Microsoft bugs, or whatever, move it back to the Backlog and check it later. You can mark it "on hold" in that case.

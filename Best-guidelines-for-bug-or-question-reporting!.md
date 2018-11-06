@@ -81,3 +81,8 @@ If the problem has already been written into an issue report, it's sometimes use
 * Do NOT put Issues in Girthub without labeling them with the labels Bug, Enhancement, or Question.
 * You can NOT have an Issue that is in progress for more than 10 days. EVER. If it takes that long to do it, then something is wrong - either break it up into smaller issues, or clarify what you are trying to do.
 * If an Issue is blocked due to Microsoft bugs, or whatever, move it back to the Backlog and check it later. You can mark it "on hold" in that case.
+* Always test the latest available build.
+* One bug per report.
+* State useful facts, not opinions or complaints.
+* If you can reproduce occasionally, but not after following specific steps, you must provide additional information for the bug to be useful.
+* If you can't reproduce the problem, there's probably no use in reporting it, unless you provide unique information about its occurrence.

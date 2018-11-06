@@ -8,10 +8,12 @@ The first step in writing a bug report is to identify exactly what the problem i
 * **Title**:
 	The title should describe the problem as best as possible. Remember that the title is read more often than any other part of the bug report.
 
-> Poor title: error-message don't display correctly
+> Poor title: **error-message don't display correctly**
+
 This title is not specific enough for someone to look at it a month from now, and remember what the bug report is referring to.
 
-> Good title: [CRUD:Offer Schema]error-message not displayed appropriated when invalid date format provided
+> Good title: **[CRUD:Offer Schema] error-message not displayed appropriated when invalid date format provided**
+
 This title is an improvement over the previous title, because it is read more often than above.
 
 Note: After submitting the issue, it is possible to improve the title.
@@ -55,8 +57,7 @@ Content from cell 1 | Content from cell 2
 ```
 
 * **Screenshots**: To attach a screenshot, please do drag and drop in text area, DO NOT attach by click the Upload File button. but make sure that no confidential data is included or shown.
-
-
+![](https://reactorcx.testrail.io/index.php?/runs/view/25&group_by=cases:section_id&group_order=asc)
 
 * **Labeling** : It is more **IMPORTANT** to labeling them with the labels as followed `Bug` or `Question`. Do NOT put Issues in GitHub without labeling them. Issue which asks whether something should be a bug, an enhancement, or nothing so it should be closed. So a question MUST change into one of these:​ 1) Bug​   2)Enhancement​  3)Closed Question Issue
 
@@ -76,7 +77,7 @@ You don't want to waste people's time reading issue reports that have already be
 If the problem has already been written into an issue report, it's sometimes useful to add additional facts if you have them.
 
 ### Suggestions
-* Do NOT put Issues in Github which are not clear - it should either be a 1) Bug, 2) Enhancement or 3) Question. If it is a Question it has to be either resolved and closed, or turned into an Enhancement or Bug. 
+* Do NOT put Issues in Github which are not clear - it should either be a 1) `Bug`, 2) `Enhancement` or 3) `Question`. If it is a Question it has to be either resolved and closed, or turned into an Enhancement or Bug. 
 * Do NOT put Issues in Girthub without labeling them with the labels Bug, Enhancement, or Question.
 * You can NOT have an Issue that is in progress for more than 10 days. EVER. If it takes that long to do it, then something is wrong - either break it up into smaller issues, or clarify what you are trying to do.
 * If an Issue is blocked due to Microsoft bugs, or whatever, move it back to the Backlog and check it later. You can mark it "on hold" in that case.

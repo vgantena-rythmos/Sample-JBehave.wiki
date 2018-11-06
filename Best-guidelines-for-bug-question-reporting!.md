@@ -57,7 +57,7 @@ Content from cell 1 | Content from cell 2
 ```
 
 * **Screenshots**: To attach a screenshot, please do drag and drop in text area, DO NOT attach by click the Upload File button. but make sure that no confidential data is included or shown.
-![](https://user-images.githubusercontent.com/25576287/43385146-9ceda4f0-93fd-11e8-8eac-bc32fc0067d2.jpg)
+![](https://user-images.githubusercontent.com/35221885/44704801-561a4000-aaba-11e8-9d8a-9958ae28ed65.png)
 
 * **Labeling** : It is more **IMPORTANT** to labeling them with the labels as followed `Bug` or `Question`. Do NOT put Issues in GitHub without labeling them. Issue which asks whether something should be a bug, an enhancement, or nothing so it should be closed. So a question MUST change into one of these:​ 1) Bug​   2)Enhancement​  3)Closed Question Issue
 
